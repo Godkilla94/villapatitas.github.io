@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etapa 4 · Habitación 1 — Agencia Villa Patitas</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;background:#FFFBEB;color:#111827;margin:0;padding:18px}
+.wrap{max-width:720px;margin:0 auto}
+header{background:#1E3A8A;color:#fff;border-radius:18px;padding:18px 22px;margin-bottom:16px}
+.card{background:#fff;border:2px solid #111827;border-radius:16px;padding:16px;margin-bottom:14px}
+audio{width:100%;margin:8px 0}
+.digits{display:flex;gap:10px;align-items:center;margin:10px 0}
+.digits input{width:56px;height:56px;font-size:1.7rem;text-align:center;font-weight:700;border:3px solid #DC2626;border-radius:12px}
+button{background:#DC2626;color:#fff;border:0;border-radius:10px;padding:11px 18px;font-weight:700;cursor:pointer}
+button.sec{background:#1E3A8A}
+.ok{color:#059669;font-weight:700}.hint{color:#D97706;font-weight:700}
+footer{font-size:.82rem;color:#475569;text-align:center;margin-top:20px}
+</style></head><body><div class="wrap">
+<header><h1>Habitación 1: La Rueda del Archivo Secreto</h1>
+<p>Etapa 4 «Árboles» · Agente Junior (8 a 10 años) · Escape Room sin registro</p></header>
+
+<div class="card"><h2>1. Audios de la Misión (Inglés nativo)</h2>
+<p><strong>Pág. 3 — Reporte del Archivo Cerrado (Case Report #1):</strong></p>
+<audio controls preload="none" src="../../audio/e4_c1_report_en.mp3"></audio>
+<p><strong>Pág. 5 y 6 — Diálogo «to be / to have» y pista clave:</strong></p>
+<audio controls preload="none" src="../../audio/e4_c1_dialogue_en.mp3"></audio></div>
+
+<div class="card"><h2>2. Verificador del Candado Escape Room (3 dígitos)</h2>
+<p>Introduce tus 3 dígitos de las páginas 3, 4 y 6 (nunca pierdes XP por reintentar):</p>
+<div class="digits">
+  <input id="d1" maxlength="1" inputmode="numeric" placeholder="D1">
+  <input id="d2" maxlength="1" inputmode="numeric" placeholder="D2">
+  <input id="d3" maxlength="1" inputmode="numeric" placeholder="D3">
+  <button onclick="checkLock()">Abrir Candado</button>
+</div>
+<p id="lockRes"></p></div>
+
+<div class="card"><h2>3. Ayudante interactivo de Cifrado César (+3)</h2>
+<p>Prueba a cifrar o descifrar palabras cortas igual que con tu rueda de papel:</p>
+<input id="ctxt" style="padding:8px 12px;border:2px solid #1E3A8A;border-radius:8px;width:210px;text-transform:uppercase" value="WKUHH NHBV">
+<button class="sec" onclick="decCaesar()">Descifrar (-3)</button>
+<p id="caesarOut"></p></div>
+
+<footer>100 % sin registro ni recolección de datos · Todo se resuelve también en papel · Audios Kokoro-82M (Apache 2.0)</footer>
+</div>
+<script>
+function checkLock(){
+  const c=(document.getElementById('d1').value||'')+(document.getElementById('d2').value||'')+(document.getElementById('d3').value||'');
+  const el=document.getElementById('lockRes');
+  if(c==='743'){el.className='ok';el.textContent='🔓 ¡CANDADO ABIERTO (7-4-3)! Habitación 1 superada: +120 XP e insignia «Maestro del código».';}
+  else{
+    let tips=[];
+    if(document.getElementById('d1').value!=='7') tips.push('Revisa el Dígito 1 (cantidad de carpetas azules en pág. 3).');
+    if(document.getElementById('d2').value!=='4') tips.push('Revisa el Dígito 2 (24 ÷ 6 zanahorias por conejo en pág. 4).');
+    if(document.getElementById('d3').value!=='3') tips.push('Revisa el Dígito 3 (número en inglés al descifrar WKUHH NHBV con -3 en pág. 6).');
+    el.className='hint'; el.textContent='Aún no abre, ¡vuelve a intentarlo! '+tips.join(' ');
+  }
+}
+function decCaesar(){
+  const s=(document.getElementById('ctxt').value||'').toUpperCase();
+  const out=[...s].map(ch=>{const n=ch.charCodeAt(0); return (n>=65&&n<=90)?String.fromCharCode((n-65+23)%26+65):ch;}).join('');
+  document.getElementById('caesarOut').innerHTML='<strong>Resultado (-3):</strong> '+out;
+}
+</script></body></html>
