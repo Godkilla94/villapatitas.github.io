@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Habitación 3 (Boss #1): Los Números Franceses — Agencia Villa Patitas</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;background:#FFFBEB;color:#111827;margin:0;padding:18px}
+.wrap{max-width:720px;margin:0 auto}
+header{background:#1E3A8A;color:#fff;border-radius:18px;padding:18px 22px;margin-bottom:16px}
+.card{background:#fff;border:2.5px solid #111827;border-radius:16px;padding:16px;margin-bottom:14px}
+audio{width:100%;margin:6px 0 12px}
+.digits{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.digits input{width:52px;height:52px;font-size:1.5rem;text-align:center;font-weight:700;border:3px solid #DC2626;border-radius:10px}
+input#sw{font-size:1.05rem;padding:8px 12px;border:2px solid #1E3A8A;border-radius:10px;text-transform:uppercase}
+button{background:#1E3A8A;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer}
+.ok{color:#059669;font-weight:700}.hint{color:#D97706;font-weight:700}
+a.back{color:#1E3A8A;font-weight:700;text-decoration:none}
+footer{font-size:.82rem;color:#475569;text-align:center;margin-top:20px}
+</style></head><body><div class="wrap">
+<p><a class="back" href="../../">← Volver al Portal de la Agencia Villa Patitas</a></p>
+<header><h1>Habitación 3 (Boss #1): Los Números Franceses</h1><p>Etapa 4 «Árboles» · Agente Junior (8 a 10 años)</p></header>
+<div class="card"><h2>1. Audios nativos del capítulo (Kokoro-82M Apache 2.0)</h2><p><strong>🔴 Francés · Pág. 15 — Le coffre des nombres (El cofre de los números · Letras mudas):</strong></p><audio controls preload='none' src='../../audio/etapa4_c3_p15_fr.mp3'></audio><p><strong>🔴 Francés · Pág. 16 — Números franceses (70, 80, 90):</strong></p><audio controls preload='none' src='../../audio/etapa4_c3_p16_fr.mp3'></audio></div>
+<div class='card'><h2>2. Verificador del Candado Escape Room (4 dígitos)</h2><p>Introduce tus 4 dígitos del capítulo (nunca pierdes XP por reintentar):</p><div class='digits'><input id='d1' maxlength='1' inputmode='numeric' placeholder='D1'><input id='d2' maxlength='1' inputmode='numeric' placeholder='D2'><input id='d3' maxlength='1' inputmode='numeric' placeholder='D3'><input id='d4' maxlength='1' inputmode='numeric' placeholder='D4'><button onclick='checkLock()'>Abrir Candado</button></div><p id='res'></p></div>
+<div class="card"><h2>Pistas rápidas sin spoilers</h2><ul><li>70÷10=7, 80÷10=8, 36÷4=9 y cuántas veces cabe 20 en 80 = 4.</li></ul></div>
+<footer>100 % sin registro ni recolección de datos · Todo el cuaderno se resuelve también en papel sin pantalla.</footer>
+</div><script>
+const CODE='7894', HINTS=["70÷10=7, 80÷10=8, 36÷4=9 y cuántas veces cabe 20 en 80 = 4."];
+function checkLock(){
+  let v=''; for(let i=1;i<=CODE.length;i++) v+=(document.getElementById('d'+i).value||'').trim();
+  const el=document.getElementById('res');
+  if(v===CODE){el.className='ok'; el.textContent='¡CANDADO ABIERTO ('+CODE.split('').join('-')+')! Misión completada en Agencia Villa Patitas.';}
+  else{el.className='hint'; el.textContent='¡Buen intento! Revisa tus pistas y vuelve a probar: '+(HINTS[0]||'Consulta la Hoja de Soluciones Graduales.');}
+}</script></body></html>
