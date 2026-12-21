@@ -1,5 +1,5 @@
 {
-  "url_base_qr": "https://villapatitas.github.io/audio",
+  "url_base_qr": "https://godkilla94.github.io/villapatitas.github.io/audio",
   "motor": "kokoro-onnx",
   "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
   "entradas": {
@@ -9,11 +9,10 @@
       "idioma": "en",
       "texto": "Dog. Hello, dog! Where is the dog?",
       "archivo": "audio/en/e1_p04_dog.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e1_p04_dog.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e1_p04_dog.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.02
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e1_p07_chat": {
       "etapa": "etapa1",
@@ -21,11 +20,10 @@
       "idioma": "fr",
       "texto": "Chat. Bonjour, le chat ! Où est le chat ?",
       "archivo": "audio/fr/e1_p07_chat.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e1_p07_chat.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e1_p07_chat.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.66
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e1_p12_one": {
       "etapa": "etapa1",
@@ -33,11 +31,10 @@
       "idioma": "en",
       "texto": "One. One bone.",
       "archivo": "audio/en/e1_p12_one.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e1_p12_one.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e1_p12_one.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 1.83
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e1_p13_deux": {
       "etapa": "etapa1",
@@ -45,11 +42,10 @@
       "idioma": "fr",
       "texto": "Un, deux. Deux pattes.",
       "archivo": "audio/fr/e1_p13_deux.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e1_p13_deux.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e1_p13_deux.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 1.91
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e1_p08_fish": {
       "etapa": "etapa1",
@@ -57,11 +53,10 @@
       "idioma": "en",
       "texto": "Fish. Hello, little fish!",
       "archivo": "audio/en/e1_p08_fish.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e1_p08_fish.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e1_p08_fish.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.21
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e1_p14_three": {
       "etapa": "etapa1",
@@ -69,11 +64,10 @@
       "idioma": "en",
       "texto": "One, two, three. Three fish!",
       "archivo": "audio/en/e1_p14_three.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e1_p14_three.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e1_p14_three.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.45
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e1_p10_bird": {
       "etapa": "etapa1",
@@ -81,11 +75,10 @@
       "idioma": "fr",
       "texto": "Oiseau. Bonjour, petit oiseau !",
       "archivo": "audio/fr/e1_p10_bird.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e1_p10_bird.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e1_p10_bird.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.57
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e1_p16_five": {
       "etapa": "etapa1",
@@ -93,11 +86,10 @@
       "idioma": "en",
       "texto": "One, two, three, four, five. Five stars!",
       "archivo": "audio/en/e1_p16_five.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e1_p16_five.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e1_p16_five.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.51
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p04_orange": {
       "etapa": "etapa2",
@@ -105,11 +97,10 @@
       "idioma": "en",
       "texto": "Orange. The cat is orange.",
       "archivo": "audio/en/e2_p04_orange.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p04_orange.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p04_orange.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.64
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p05_rouge": {
       "etapa": "etapa2",
@@ -117,11 +108,10 @@
       "idioma": "fr",
       "texto": "Rouge. La pomme est rouge.",
       "archivo": "audio/fr/e2_p05_rouge.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p05_rouge.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p05_rouge.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.17
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p06_blue": {
       "etapa": "etapa2",
@@ -129,11 +119,10 @@
       "idioma": "en",
       "texto": "Blue. The bird is blue.",
       "archivo": "audio/en/e2_p06_blue.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p06_blue.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p06_blue.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.15
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p07_vert": {
       "etapa": "etapa2",
@@ -141,11 +130,10 @@
       "idioma": "fr",
       "texto": "Vert. La tortue est verte.",
       "archivo": "audio/fr/e2_p07_vert.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p07_vert.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p07_vert.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.32
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p08_ears": {
       "etapa": "etapa2",
@@ -153,11 +141,10 @@
       "idioma": "en",
       "texto": "Ears. Long ears are soft.",
       "archivo": "audio/en/e2_p08_ears.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p08_ears.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p08_ears.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.59
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p09_oreilles": {
       "etapa": "etapa2",
@@ -165,11 +152,10 @@
       "idioma": "fr",
       "texto": "Oreilles. Les oreilles sont grandes.",
       "archivo": "audio/fr/e2_p09_oreilles.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p09_oreilles.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p09_oreilles.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.55
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p10_tail": {
       "etapa": "etapa2",
@@ -177,11 +163,10 @@
       "idioma": "en",
       "texto": "Tail. Leo has a tail.",
       "archivo": "audio/en/e2_p10_tail.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p10_tail.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p10_tail.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.32
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p11_queue": {
       "etapa": "etapa2",
@@ -189,11 +174,10 @@
       "idioma": "fr",
       "texto": "Queue. La queue est longue.",
       "archivo": "audio/fr/e2_p11_queue.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p11_queue.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p11_queue.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 1.93
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p12_bone": {
       "etapa": "etapa2",
@@ -201,11 +185,10 @@
       "idioma": "en",
       "texto": "Bone. Leo eats a bone.",
       "archivo": "audio/en/e2_p12_bone.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p12_bone.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p12_bone.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.38
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p13_carotte": {
       "etapa": "etapa2",
@@ -213,11 +196,10 @@
       "idioma": "fr",
       "texto": "Carotte. Emma mange une carotte.",
       "archivo": "audio/fr/e2_p13_carotte.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p13_carotte.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p13_carotte.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.51
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p14_yellow": {
       "etapa": "etapa2",
@@ -225,11 +207,10 @@
       "idioma": "en",
       "texto": "Yellow. The fish is yellow.",
       "archivo": "audio/en/e2_p14_yellow.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p14_yellow.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p14_yellow.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.3
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p15_pomme": {
       "etapa": "etapa2",
@@ -237,11 +218,10 @@
       "idioma": "fr",
       "texto": "Pomme. La poule voit la pomme.",
       "archivo": "audio/fr/e2_p15_pomme.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p15_pomme.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p15_pomme.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.17
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p16_six": {
       "etapa": "etapa2",
@@ -249,11 +229,10 @@
       "idioma": "en",
       "texto": "Six. One, two, three, four, five, six bones.",
       "archivo": "audio/en/e2_p16_six.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p16_six.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p16_six.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.58
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p17_sept": {
       "etapa": "etapa2",
@@ -261,11 +240,10 @@
       "idioma": "fr",
       "texto": "Sept. Sept carottes pour Emma.",
       "archivo": "audio/fr/e2_p17_sept.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p17_sept.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p17_sept.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.21
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p18_eight": {
       "etapa": "etapa2",
@@ -273,11 +251,10 @@
       "idioma": "en",
       "texto": "Eight. Eight little fish.",
       "archivo": "audio/en/e2_p18_eight.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p18_eight.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p18_eight.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.13
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p19_neuf": {
       "etapa": "etapa2",
@@ -285,11 +262,10 @@
       "idioma": "fr",
       "texto": "Neuf. Neuf jolies fleurs.",
       "archivo": "audio/fr/e2_p19_neuf.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p19_neuf.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p19_neuf.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.13
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p20_ten": {
       "etapa": "etapa2",
@@ -297,11 +273,10 @@
       "idioma": "en",
       "texto": "Ten. Ten bright stars.",
       "archivo": "audio/en/e2_p20_ten.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p20_ten.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p20_ten.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.36
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p21_color6": {
       "etapa": "etapa2",
@@ -309,11 +284,10 @@
       "idioma": "fr",
       "texto": "Six. Colorie seulement six pommes rouges.",
       "archivo": "audio/fr/e2_p21_color6.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p21_color6.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p21_color6.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.89
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p22_match_en": {
       "etapa": "etapa2",
@@ -321,11 +295,10 @@
       "idioma": "en",
       "texto": "Dog. Bone. Cat.",
       "archivo": "audio/en/e2_p22_match_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p22_match_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p22_match_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.13
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p23_match_fr": {
       "etapa": "etapa2",
@@ -333,11 +306,10 @@
       "idioma": "fr",
       "texto": "Lapin. Carotte. Poisson.",
       "archivo": "audio/fr/e2_p23_match_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p23_match_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p23_match_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.19
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p24_maze_en": {
       "etapa": "etapa2",
@@ -345,11 +317,10 @@
       "idioma": "en",
       "texto": "The dog finds a bone.",
       "archivo": "audio/en/e2_p24_maze_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p24_maze_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p24_maze_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.02
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p25_maze_fr": {
       "etapa": "etapa2",
@@ -357,11 +328,10 @@
       "idioma": "fr",
       "texto": "Le lapin trouve la carotte.",
       "archivo": "audio/fr/e2_p25_maze_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p25_maze_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p25_maze_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.3
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p26_wordsearch_en": {
       "etapa": "etapa2",
@@ -369,11 +339,10 @@
       "idioma": "en",
       "texto": "Blue. Ears. Tail.",
       "archivo": "audio/en/e2_p26_wordsearch_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p26_wordsearch_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p26_wordsearch_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.0
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p27_wordsearch_fr": {
       "etapa": "etapa2",
@@ -381,11 +350,10 @@
       "idioma": "fr",
       "texto": "Vert. Chat. Rouge.",
       "archivo": "audio/fr/e2_p27_wordsearch_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p27_wordsearch_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p27_wordsearch_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 1.93
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p28_code_en": {
       "etapa": "etapa2",
@@ -393,11 +361,10 @@
       "idioma": "en",
       "texto": "One is blue. Two is orange. Three is red.",
       "archivo": "audio/en/e2_p28_code_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p28_code_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p28_code_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.6
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p29_code_fr": {
       "etapa": "etapa2",
@@ -405,11 +372,10 @@
       "idioma": "fr",
       "texto": "Un est vert. Deux est rouge. Trois est jaune.",
       "archivo": "audio/fr/e2_p29_code_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e2_p29_code_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e2_p29_code_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.04
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e2_p30_review_en": {
       "etapa": "etapa2",
@@ -417,11 +383,10 @@
       "idioma": "en",
       "texto": "Orange. Blue. Ears. Tail. Bone. Great job!",
       "archivo": "audio/en/e2_p30_review_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e2_p30_review_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e2_p30_review_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.79
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p04_garden": {
       "etapa": "etapa3",
@@ -429,11 +394,10 @@
       "idioma": "en",
       "texto": "Leo is a playful dog. Every morning he runs in the sunny garden.",
       "archivo": "audio/en/e3_p04_garden.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p04_garden.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p04_garden.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.05
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p05_jardin": {
       "etapa": "etapa3",
@@ -441,11 +405,10 @@
       "idioma": "fr",
       "texto": "Sara est un petit oiseau vert. Elle chante dans le grand jardin.",
       "archivo": "audio/fr/e3_p05_jardin.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p05_jardin.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p05_jardin.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.56
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p06_house": {
       "etapa": "etapa3",
@@ -453,11 +416,10 @@
       "idioma": "en",
       "texto": "Lucas lives in a warm cozy house. He looks at the garden.",
       "archivo": "audio/en/e3_p06_house.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p06_house.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p06_house.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.64
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p07_maison": {
       "etapa": "etapa3",
@@ -465,11 +427,10 @@
       "idioma": "fr",
       "texto": "La maison de Lucas est très chaude. Il regarde le jardin.",
       "archivo": "audio/fr/e3_p07_maison.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p07_maison.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p07_maison.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.34
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p08_name": {
       "etapa": "etapa3",
@@ -477,11 +438,10 @@
       "idioma": "en",
       "texto": "What is your pet's name? My name is Leo.",
       "archivo": "audio/en/e3_p08_name.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p08_name.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p08_name.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.13
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p09_animal": {
       "etapa": "etapa3",
@@ -489,11 +449,10 @@
       "idioma": "fr",
       "texto": "Comment s'appelle ton animal ? Mon animal s'appelle Léo.",
       "archivo": "audio/fr/e3_p09_animal.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p09_animal.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p09_animal.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.07
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p10_happy": {
       "etapa": "etapa3",
@@ -501,11 +460,10 @@
       "idioma": "en",
       "texto": "Clara visits the vet clinic. She is healthy and very happy.",
       "archivo": "audio/en/e3_p10_happy.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p10_happy.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p10_happy.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.47
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p11_fleur": {
       "etapa": "etapa3",
@@ -513,11 +471,10 @@
       "idioma": "fr",
       "texto": "Bruno trouve une belle fleur dans le jardin.",
       "archivo": "audio/fr/e3_p11_fleur.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p11_fleur.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p11_fleur.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.04
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p12_friend": {
       "etapa": "etapa3",
@@ -525,11 +482,10 @@
       "idioma": "en",
       "texto": "Hugo invites his good friend Nico to his house.",
       "archivo": "audio/en/e3_p12_friend.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p12_friend.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p12_friend.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.55
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p13_ami": {
       "etapa": "etapa3",
@@ -537,11 +493,10 @@
       "idioma": "fr",
       "texto": "Matéo accompagne son amie Laura chez le vétérinaire.",
       "archivo": "audio/fr/e3_p13_ami.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p13_ami.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p13_ami.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.87
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p14_water": {
       "etapa": "etapa3",
@@ -549,11 +504,10 @@
       "idioma": "en",
       "texto": "Clean water keeps every pet strong and happy.",
       "archivo": "audio/en/e3_p14_water.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p14_water.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p14_water.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.26
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p15_eau": {
       "etapa": "etapa3",
@@ -561,11 +515,10 @@
       "idioma": "fr",
       "texto": "Chaque animal a besoin d'eau propre et fraîche.",
       "archivo": "audio/fr/e3_p15_eau.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p15_eau.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p15_eau.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.32
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p16_walk": {
       "etapa": "etapa3",
@@ -573,11 +526,10 @@
       "idioma": "en",
       "texto": "Where are you going, Mateo? I am walking in the garden.",
       "archivo": "audio/en/e3_p16_walk.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p16_walk.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p16_walk.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.96
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p17_panier": {
       "etapa": "etapa3",
@@ -585,11 +537,10 @@
       "idioma": "fr",
       "texto": "Laura arrose chaque fleur avec de l'eau dans le jardin.",
       "archivo": "audio/fr/e3_p17_panier.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p17_panier.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p17_panier.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.66
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p18_teatime": {
       "etapa": "etapa3",
@@ -597,11 +548,10 @@
       "idioma": "en",
       "texto": "Welcome to my house, friend! Do you have fresh water?",
       "archivo": "audio/en/e3_p18_teatime.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p18_teatime.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p18_teatime.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.79
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p19_visite": {
       "etapa": "etapa3",
@@ -609,11 +559,10 @@
       "idioma": "fr",
       "texto": "Bonjour ! Mon ami Nico est un poussin très gai.",
       "archivo": "audio/fr/e3_p19_visite.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p19_visite.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p19_visite.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.47
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p20_song": {
       "etapa": "etapa3",
@@ -621,11 +570,10 @@
       "idioma": "en",
       "texto": "What is the name of that melody? It is the Happy Friends Song!",
       "archivo": "audio/en/e3_p20_song.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p20_song.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p20_song.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.11
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p21_arrosoir": {
       "etapa": "etapa3",
@@ -633,11 +581,10 @@
       "idioma": "fr",
       "texto": "Emma donne de l'eau à la fleur rouge dans le jardin.",
       "archivo": "audio/fr/e3_p21_arrosoir.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p21_arrosoir.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p21_arrosoir.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.58
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p22_brave": {
       "etapa": "etapa3",
@@ -645,11 +592,10 @@
       "idioma": "en",
       "texto": "Are you ready, Leo? Yes, the vet is my friend.",
       "archivo": "audio/en/e3_p22_brave.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p22_brave.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p22_brave.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.75
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p23_gouter": {
       "etapa": "etapa3",
@@ -657,11 +603,10 @@
       "idioma": "fr",
       "texto": "Hugo prépare un goûter dans la maison avec son ami Lucas.",
       "archivo": "audio/fr/e3_p23_gouter.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p23_gouter.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p23_gouter.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.15
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p24_fourteen": {
       "etapa": "etapa3",
@@ -669,11 +614,10 @@
       "idioma": "en",
       "texto": "Fourteen. Count fourteen bones.",
       "archivo": "audio/en/e3_p24_fourteen.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p24_fourteen.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p24_fourteen.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.72
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p25_seize": {
       "etapa": "etapa3",
@@ -681,11 +625,10 @@
       "idioma": "fr",
       "texto": "Seize. Compte les seize fleurs du jardin.",
       "archivo": "audio/fr/e3_p25_seize.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p25_seize.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p25_seize.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.87
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p26_add_en": {
       "etapa": "etapa3",
@@ -693,11 +636,10 @@
       "idioma": "en",
       "texto": "Six plus five equals eleven.",
       "archivo": "audio/en/e3_p26_add_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p26_add_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p26_add_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.59
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p27_add_fr": {
       "etapa": "etapa3",
@@ -705,11 +647,10 @@
       "idioma": "fr",
       "texto": "Sept plus six font treize carottes.",
       "archivo": "audio/fr/e3_p27_add_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p27_add_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p27_add_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.49
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p28_sub_en": {
       "etapa": "etapa3",
@@ -717,11 +658,10 @@
       "idioma": "en",
       "texto": "Ten minus four equals six fish.",
       "archivo": "audio/en/e3_p28_sub_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p28_sub_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p28_sub_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.83
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p29_sub_fr": {
       "etapa": "etapa3",
@@ -729,11 +669,10 @@
       "idioma": "fr",
       "texto": "Douze moins cinq font sept étoiles.",
       "archivo": "audio/fr/e3_p29_sub_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p29_sub_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p29_sub_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.68
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p30_by2_en": {
       "etapa": "etapa3",
@@ -741,11 +680,10 @@
       "idioma": "en",
       "texto": "Two, four, six, eight, ten, twelve, fourteen, sixteen, eighteen, twenty.",
       "archivo": "audio/en/e3_p30_by2_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p30_by2_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p30_by2_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.09
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p31_by2_fr": {
       "etapa": "etapa3",
@@ -753,11 +691,10 @@
       "idioma": "fr",
       "texto": "Deux, quatre, six, huit, dix, douze, quatorze, seize, dix-huit, vingt.",
       "archivo": "audio/fr/e3_p31_by2_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p31_by2_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p31_by2_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.75
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p32_cross_en": {
       "etapa": "etapa3",
@@ -765,11 +702,10 @@
       "idioma": "en",
       "texto": "House. Happy. Dog.",
       "archivo": "audio/en/e3_p32_cross_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p32_cross_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p32_cross_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.23
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p33_cross_fr": {
       "etapa": "etapa3",
@@ -777,11 +713,10 @@
       "idioma": "fr",
       "texto": "Jardin. Ami. Eau.",
       "archivo": "audio/fr/e3_p33_cross_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p33_cross_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p33_cross_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 1.93
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p34_cross2_en": {
       "etapa": "etapa3",
@@ -789,11 +724,10 @@
       "idioma": "en",
       "texto": "Garden. Name. Water.",
       "archivo": "audio/en/e3_p34_cross2_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p34_cross2_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p34_cross2_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.45
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p35_comp_fr": {
       "etapa": "etapa3",
@@ -801,11 +735,10 @@
       "idioma": "fr",
       "texto": "Maison. Fleur. Animal.",
       "archivo": "audio/fr/e3_p35_comp_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p35_comp_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p35_comp_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 2.17
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p36_comp_en": {
       "etapa": "etapa3",
@@ -813,11 +746,10 @@
       "idioma": "en",
       "texto": "Water. Friend. Happy. My friend is happy.",
       "archivo": "audio/en/e3_p36_comp_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p36_comp_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p36_comp_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.43
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p37_comp2_fr": {
       "etapa": "etapa3",
@@ -825,11 +757,10 @@
       "idioma": "fr",
       "texto": "Jardin. Eau. Ami. Mon ami aime le jardin.",
       "archivo": "audio/fr/e3_p37_comp2_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e3_p37_comp2_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e3_p37_comp2_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.41
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e3_p38_review_en": {
       "etapa": "etapa3",
@@ -837,11 +768,10 @@
       "idioma": "en",
       "texto": "Garden. House. Name. Happy. Friend. Water. Well done!",
       "archivo": "audio/en/e3_p38_review_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e3_p38_review_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e3_p38_review_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.9
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p04_routine": {
       "etapa": "etapa4",
@@ -849,11 +779,10 @@
       "idioma": "en",
       "texto": "Leo is an energetic dog. He has a gentle morning routine in Villa Patitas.",
       "archivo": "audio/en/e4_p04_routine.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p04_routine.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p04_routine.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 6.09
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p05_soin": {
       "etapa": "etapa4",
@@ -861,11 +790,10 @@
       "idioma": "fr",
       "texto": "Clara est une tortue calme. Elle prend soin de ses plantes chaque matin.",
       "archivo": "audio/fr/e4_p05_soin.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p05_soin.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p05_soin.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.75
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p06_brush": {
       "etapa": "etapa4",
@@ -873,11 +801,10 @@
       "idioma": "en",
       "texto": "Is it time for our afternoon routine? Yes, I have your soft brush right here.",
       "archivo": "audio/en/e4_p06_brush.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p06_brush.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p06_brush.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.84
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p07_brosse": {
       "etapa": "etapa4",
@@ -885,11 +812,10 @@
       "idioma": "fr",
       "texto": "Matéo a une grande brosse en bois. Il prend soin de sa crinière.",
       "archivo": "audio/fr/e4_p07_brosse.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p07_brosse.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p07_brosse.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.64
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p08_healthy": {
       "etapa": "etapa4",
@@ -897,11 +823,10 @@
       "idioma": "en",
       "texto": "Emma has crunchy carrots and clean water. Her healthy routine keeps her strong.",
       "archivo": "audio/en/e4_p08_healthy.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p08_healthy.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p08_healthy.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.56
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p09_sante": {
       "etapa": "etapa4",
@@ -909,11 +834,10 @@
       "idioma": "fr",
       "texto": "Pour garder une bonne santé, Bruno mange des légumes frais chaque jour.",
       "archivo": "audio/fr/e4_p09_sante.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p09_sante.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p09_sante.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.73
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p10_patient": {
       "etapa": "etapa4",
@@ -921,11 +845,10 @@
       "idioma": "en",
       "texto": "Clara is a patient turtle. We are all learning one slow step at a time.",
       "archivo": "audio/en/e4_p10_patient.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p10_patient.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p10_patient.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.05
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p11_patience": {
       "etapa": "etapa4",
@@ -933,11 +856,10 @@
       "idioma": "fr",
       "texto": "Nora est un poisson doré qui observe le monde avec patience.",
       "archivo": "audio/fr/e4_p11_patience.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p11_patience.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p11_patience.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.64
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p12_shelter": {
       "etapa": "etapa4",
@@ -945,11 +867,10 @@
       "idioma": "en",
       "texto": "Every pet needs a safe shelter. Sara is patient and welcoming.",
       "archivo": "audio/en/e4_p12_shelter.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p12_shelter.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p12_shelter.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.98
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p13_refuge": {
       "etapa": "etapa4",
@@ -957,11 +878,10 @@
       "idioma": "fr",
       "texto": "Laura est une poule généreuse qui tient un petit refuge de jardin.",
       "archivo": "audio/fr/e4_p13_refuge.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p13_refuge.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p13_refuge.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.88
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p14_respect": {
       "etapa": "etapa4",
@@ -969,11 +889,10 @@
       "idioma": "en",
       "texto": "Hugo has big ideas about respect. Every voice matters in Villa Patitas.",
       "archivo": "audio/en/e4_p14_respect.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p14_respect.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p14_respect.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.94
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p15_gentillesse": {
       "etapa": "etapa4",
@@ -981,11 +900,10 @@
       "idioma": "fr",
       "texto": "Nico est un petit poussin plein de gentillesse. Un mot gentil illumine la journée.",
       "archivo": "audio/fr/e4_p15_gentillesse.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p15_gentillesse.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p15_gentillesse.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.84
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p16_trust": {
       "etapa": "etapa4",
@@ -993,11 +911,10 @@
       "idioma": "en",
       "texto": "Trust grows slowly like a tree. Mateo waits with respect and patience.",
       "archivo": "audio/en/e4_p16_trust.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p16_trust.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p16_trust.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.54
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p17_confiance": {
       "etapa": "etapa4",
@@ -1005,11 +922,10 @@
       "idioma": "fr",
       "texto": "Léo donne confiance à ses amis avec gentillesse et patience.",
       "archivo": "audio/fr/e4_p17_confiance.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p17_confiance.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p17_confiance.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.56
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p18_evening": {
       "etapa": "etapa4",
@@ -1017,11 +933,10 @@
       "idioma": "en",
       "texto": "A calm evening routine builds deep trust in a warm shelter.",
       "archivo": "audio/en/e4_p18_evening.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p18_evening.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p18_evening.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.49
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p19_refuge_pm": {
       "etapa": "etapa4",
@@ -1029,11 +944,10 @@
       "idioma": "fr",
       "texto": "Au refuge, les animaux apprennent la confiance jour après jour.",
       "archivo": "audio/fr/e4_p19_refuge_pm.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p19_refuge_pm.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p19_refuge_pm.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.54
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p20_market": {
       "etapa": "etapa4",
@@ -1041,11 +955,10 @@
       "idioma": "en",
       "texto": "Bruno has healthy herbs and bright strawberries. Customers wait with respect.",
       "archivo": "audio/en/e4_p20_market.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p20_market.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p20_market.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.62
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p21_chorale": {
       "etapa": "etapa4",
@@ -1053,11 +966,10 @@
       "idioma": "fr",
       "texto": "Sara est la cheffe de la chorale. Chanter avec gentillesse fait du bien.",
       "archivo": "audio/fr/e4_p21_chorale.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p21_chorale.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p21_chorale.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.83
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p22_pond": {
       "etapa": "etapa4",
@@ -1065,11 +977,10 @@
       "idioma": "en",
       "texto": "Nora has sparkling fins and a patient personality. She feels trust when visitors are quiet.",
       "archivo": "audio/en/e4_p22_pond.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p22_pond.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p22_pond.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 7.07
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p23_biblio": {
       "etapa": "etapa4",
@@ -1077,11 +988,10 @@
       "idioma": "fr",
       "texto": "Hugo a une petite bibliothèque près du refuge. Lire donne confiance.",
       "archivo": "audio/fr/e4_p23_biblio.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p23_biblio.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p23_biblio.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.05
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p24_circle": {
       "etapa": "etapa4",
@@ -1089,11 +999,10 @@
       "idioma": "en",
       "texto": "Laura is the host of the storytelling circle. Everyone listens with respect.",
       "archivo": "audio/en/e4_p24_circle.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p24_circle.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p24_circle.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.67
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p25_dessin": {
       "etapa": "etapa4",
@@ -1101,11 +1010,10 @@
       "idioma": "fr",
       "texto": "Lucas est un chat artiste. Chaque ligne peut devenir une fleur ou une étoile.",
       "archivo": "audio/fr/e4_p25_dessin.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p25_dessin.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p25_dessin.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.43
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p26_parkday": {
       "etapa": "etapa4",
@@ -1113,11 +1021,10 @@
       "idioma": "en",
       "texto": "Nico has a sunny morning routine. Showing respect for nature keeps every trail clean.",
       "archivo": "audio/en/e4_p26_parkday.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p26_parkday.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p26_parkday.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 6.78
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p27_fete": {
       "etapa": "etapa4",
@@ -1125,11 +1032,10 @@
       "idioma": "fr",
       "texto": "C'est la grande fête des jardins à Villa Patitas. Chacun partage avec gentillesse.",
       "archivo": "audio/fr/e4_p27_fete.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p27_fete.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p27_fete.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.97
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p28_tables34": {
       "etapa": "etapa4",
@@ -1137,11 +1043,10 @@
       "idioma": "en",
       "texto": "Four times three equals twelve. Three times seven equals twenty-one.",
       "archivo": "audio/en/e4_p28_tables34.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p28_tables34.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p28_tables34.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.26
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p29_fr70": {
       "etapa": "etapa4",
@@ -1149,11 +1054,10 @@
       "idioma": "fr",
       "texto": "Soixante-dix. Soixante plus dix égale soixante-dix.",
       "archivo": "audio/fr/e4_p29_fr70.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p29_fr70.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p29_fr70.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.32
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p30_tables67": {
       "etapa": "etapa4",
@@ -1161,11 +1065,10 @@
       "idioma": "en",
       "texto": "Six times seven equals forty-two. Seven times nine equals sixty-three.",
       "archivo": "audio/en/e4_p30_tables67.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p30_tables67.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p30_tables67.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 6.05
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p31_fr80": {
       "etapa": "etapa4",
@@ -1173,11 +1076,10 @@
       "idioma": "fr",
       "texto": "Quatre-vingts. Quatre fois vingt égale quatre-vingts.",
       "archivo": "audio/fr/e4_p31_fr80.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p31_fr80.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p31_fr80.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.17
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p32_tables89": {
       "etapa": "etapa4",
@@ -1185,11 +1087,10 @@
       "idioma": "en",
       "texto": "Eight times eight is sixty-four. Ten times ten is one hundred.",
       "archivo": "audio/en/e4_p32_tables89.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p32_tables89.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p32_tables89.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.13
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p33_fr90": {
       "etapa": "etapa4",
@@ -1197,11 +1098,10 @@
       "idioma": "fr",
       "texto": "Quatre-vingt-dix. Quatre fois vingt plus dix égale quatre-vingt-dix. Cent.",
       "archivo": "audio/fr/e4_p33_fr90.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p33_fr90.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p33_fr90.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.71
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p34_prob_en": {
       "etapa": "etapa4",
@@ -1209,11 +1109,10 @@
       "idioma": "en",
       "texto": "A pet shelter has forty-eight blankets and receives thirty-six more.",
       "archivo": "audio/en/e4_p34_prob_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p34_prob_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p34_prob_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.79
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p35_prob_fr": {
       "etapa": "etapa4",
@@ -1221,11 +1120,10 @@
       "idioma": "fr",
       "texto": "Bruno a trente-cinq pommes et récolte quarante-cinq pommes. Total quatre-vingts.",
       "archivo": "audio/fr/e4_p35_prob_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p35_prob_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p35_prob_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.3
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p36_chal_en": {
       "etapa": "etapa4",
@@ -1233,11 +1131,10 @@
       "idioma": "en",
       "texto": "Fifty. Seventy-five. One hundred. Eleven times eight equals eighty-eight.",
       "archivo": "audio/en/e4_p36_chal_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p36_chal_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p36_chal_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.92
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p37_chal_fr": {
       "etapa": "etapa4",
@@ -1245,11 +1142,10 @@
       "idioma": "fr",
       "texto": "Soixante-dix-sept. Quatre-vingt-seize. Bravo !",
       "archivo": "audio/fr/e4_p37_chal_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p37_chal_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p37_chal_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.3
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p38_story_en": {
       "etapa": "etapa4",
@@ -1257,11 +1153,10 @@
       "idioma": "en",
       "texto": "Once upon a sunny morning in Villa Patitas, your own story begins!",
       "archivo": "audio/en/e4_p38_story_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p38_story_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p38_story_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.94
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p39_story_fr": {
       "etapa": "etapa4",
@@ -1269,11 +1164,10 @@
       "idioma": "fr",
       "texto": "Un beau matin dans le jardin de Villa Patitas, ton histoire commence !",
       "archivo": "audio/fr/e4_p39_story_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p39_story_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p39_story_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.83
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p40_diary_en": {
       "etapa": "etapa4",
@@ -1281,11 +1175,10 @@
       "idioma": "en",
       "texto": "My pet diary. Write about your pet's care, routine, and favorite game.",
       "archivo": "audio/en/e4_p40_diary_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p40_diary_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p40_diary_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.26
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p41_diary_fr": {
       "etapa": "etapa4",
@@ -1293,11 +1186,10 @@
       "idioma": "fr",
       "texto": "Le journal de mon animal. Décris ses soins, sa santé et ses jeux.",
       "archivo": "audio/fr/e4_p41_diary_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p41_diary_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p41_diary_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.92
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p42_comic_en": {
       "etapa": "etapa4",
@@ -1305,11 +1197,10 @@
       "idioma": "en",
       "texto": "Hi friends! Be patient! Great teamwork!",
       "archivo": "audio/en/e4_p42_comic_en.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p42_comic_en.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p42_comic_en.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 3.32
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p43_comic_fr": {
       "etapa": "etapa4",
@@ -1317,11 +1208,10 @@
       "idioma": "fr",
       "texto": "Bonjour ! Super ! Avec patience, nous réussissons ensemble. Merci !",
       "archivo": "audio/fr/e4_p43_comic_fr.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/fr/e4_p43_comic_fr.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/fr/e4_p43_comic_fr.mp3",
       "motor": "kokoro-onnx",
       "voz": "ff_siwis",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 4.88
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     },
     "e4_p46_grad": {
       "etapa": "etapa4",
@@ -1329,11 +1219,10 @@
       "idioma": "en",
       "texto": "Congratulations! You are now an independent reader in Villa Patitas!",
       "archivo": "audio/en/e4_p46_grad.mp3",
-      "qr_url": "https://villapatitas.github.io/audio/en/e4_p46_grad.mp3",
+      "qr_url": "https://godkilla94.github.io/villapatitas.github.io/audio/en/e4_p46_grad.mp3",
       "motor": "kokoro-onnx",
       "voz": "af_heart",
-      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)",
-      "duracion_seg": 5.33
+      "licencia": "Apache-2.0 (Kokoro-82M v1.0) + MIT (kokoro-onnx) + CC-BY-4.0 (SIWIS French voice)"
     }
   }
 }
